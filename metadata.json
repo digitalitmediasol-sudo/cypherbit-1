@@ -1,0 +1,7 @@
+{
+  "name": "Cypherbit - Innovation Redefined",
+  "description": "A premium technology consultancy website for Cypherbit, inspired by high-end IT service templates, featuring service showcases, digital transformation insights, and a Gemini-powered smart assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
